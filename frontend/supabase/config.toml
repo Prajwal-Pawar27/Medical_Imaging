@@ -1,0 +1,7 @@
+project_id = "mcrhekoocwnwwprjcnio"
+
+[functions.analyze-xray]
+verify_jwt = false
+
+[functions.generate-gradcam]
+verify_jwt = false

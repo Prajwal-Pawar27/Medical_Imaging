@@ -1,0 +1,11 @@
+# Ignore large folders
+data/
+node_modules/
+venv_cuda_compatible/
+
+# Ignore model files
+*.pth
+
+# Ignore Python cache
+__pycache__/
+*.pyc
